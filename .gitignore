@@ -4,3 +4,14 @@ node_modules
 .env.*
 *.pem
 *.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/

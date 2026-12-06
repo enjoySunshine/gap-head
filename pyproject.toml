@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gap-head"
+version = "0.1.0"
+description = "Late audio packets with a gap-contiguous playhead: receive store and playback view in two directories"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "gap-head task" }]
+keywords = ["audio", "jitter-buffer", "reorder", "playhead", "gap-fill"]
+dependencies = []
+
+[project.scripts]
+gap-head = "gap_head.cli:main"
+
+[tool.setuptools]
+packages = ["gap_head"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-q"
